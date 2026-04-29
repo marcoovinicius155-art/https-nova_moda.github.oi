@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Meu Site</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+    }
+    header {
+      background: #0d6efd;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: #333;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 40px;
+      text-align: center;
+    }
+    .btn {
+      background: #0d6efd;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      position: fixed;
+      width: 100%;
+      bottom: 0;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Bem-vindo ao meu site</h1>
+  <p>Seu slogan aqui 🚀</p>
+</header>
+
+<nav>
+  <a href="#">Início</a>
+  <a href="#sobre">Sobre</a>
+  <a href="#contato">Contato</a>
+</nav>
+
+<section id="sobre">
+  <h2>Sobre</h2>
+  <p>Fale sobre você ou seu negócio aqui.</p>
+</section>
+
+<section id="contato">
+  <h2>Contato</h2>
+  <p>Email: seuemail@email.com</p>
+  <button class="btn" onclick="alert('Obrigado pelo contato!')">Falar comigo</button>
+</section>
+
+<footer>
+  <p>© 2026 Meu Site</p>
+</footer>
+
+</body>
+</html>
